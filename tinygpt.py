@@ -111,7 +111,7 @@ import sentencepiece as spm
 sp = spm.SentencePieceProcessor()
 sp.load("tokenizer.model")
 
-context = torch.tensor([sp.encode("machine learning")], dtype=torch.long)
+context = torch.tensor([sp.encode("politik")], dtype=torch.long)
 
 out = model.generate(context, max_new_tokens=100)
 
