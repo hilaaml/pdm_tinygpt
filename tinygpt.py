@@ -19,7 +19,7 @@ with open("corpus.txt", "r", encoding="utf-8") as f:
 spm.SentencePieceTrainer.Train(
     input="corpus.txt",
     model_prefix="tokenizer",
-    vocab_size=40,     
+    vocab_size=100,     
     model_type="bpe"
 )
 
